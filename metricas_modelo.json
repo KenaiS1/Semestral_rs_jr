@@ -1,0 +1,20 @@
+{
+  "modelo": "random_forest",
+  "sklearn": "1.9.1",
+  "pr_auc": 0.238,
+  "roc_auc": 0.831,
+  "media_o_alta": {
+    "umbral": 0.05,
+    "recall": 0.84,
+    "precision": 0.118,
+    "pacientes_marcados": 355
+  },
+  "alta": {
+    "umbral": 0.15,
+    "recall": 0.36,
+    "precision": 0.228,
+    "pacientes_marcados": 79
+  },
+  "pacientes_prueba": 1022,
+  "acv_en_prueba": 50
+}

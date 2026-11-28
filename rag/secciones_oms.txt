@@ -1,0 +1,567 @@
+=== ÍNDICE, pág. PDF 3 ===
+Índice
+Abreviaturas y siglas usadas en este documento ……………………………………………v
+Resumen …………………………………………………………………………………1
+Introducción ………………………………………………………………………………2
+Antecedentes, alcance y ﬁnalidad de las directrices ……………………………………2
+Parte I El enfoque del riesgo total para la prevención de las enfermedades cardiovasculares ……7
+Justiﬁcación de la orientación hacia los grupos de alto riesgo ………………………8
+Estrategias complementarias para la prevención y el control 
+de las enfermedades cardiovasculares ……………………………………………11
+Umbral para realizar las intervenciones …………………………………………11
+Tablas de predicción del riesgo: virtudes y limitaciones …………………………13
+Tablas de predicción del riesgo cardiovascular de la OMS/ISH …………………17
+Evaluación clínica del riesgo cardiovascular ………………………………………19
+Anamnesis ………………………………………………………………………20
+Exploración física…………………………………………………………………20
+Cuándo deben tomarse decisiones terapéuticas sin usar los diagramas 
+de predicción del riesgo …………………………………………………………21
+Aplicación de los diagramas de predicción del riesgo de la OMS/ISH ……………22
+Metas de la aplicación de las recomendaciones en materia de prevención …………23
+Parte II Recomendaciones para la prevención de las enfermedades cardiovasculares ………25
+Cuadro 5. Niveles de comprobación cientíﬁca y grados de las recomendaciones ……26
+Grados de las recomendaciones …………………………………………………27
+Parte IIIBase de las recomendaciones (los mejores datos probatorios disponibles) ……………33
+1. Modiﬁcación del comportamiento……………………………………………34
+1.1 Tabaco ……………………………………………………………………35
+1.2 Régimen alimentario ……………………………………………………37
+1.3 Actividad física……………………………………………………………44
+1.4 Peso corporal ……………………………………………………………45
+1.5 Alcohol …………………………………………………………………47
+2.   Factores psicosociales …………………………………………………………48
+3.   Intervenciones orientadas a múltiples factores de riesgo ………………………50
+4.   Disminución de la presión arterial ……………………………………………50
+Presión arterial: metas ………………………………………………………51
+Elección del tratamiento farmacológico inicial ………………………………52
+5.   Reducción de los lípidos ……………………………………………………58
+Beneﬁcios ……………………………………………………………………58
+Riesgos ………………………………………………………………………63
+Control del tratamiento ………………………………………………………64
+iii
+
+=== ÍNDICE, pág. PDF 4 ===
+iv  Prevención de las enfermedades cardiovasculares
+6.   Costo–efectividad, factibilidad e implicaciones en materia de recursos 
+del tratamiento antihipertensivo y con estatinas ………………………………65
+7.   Control de la glucemia ………………………………………………………66
+8.   Tratamiento con ácido acetilsalicílico …………………………………………68
+Riesgos ………………………………………………………………………69
+Balance de riesgos y beneﬁcios ………………………………………………70
+9.   Combinaciones de dosis ﬁjas …………………………………………………70
+10. Tratamiento hormonal ………………………………………………………72
+Referencias ………………………………………………………………………………73
+ANEXO 1. Estados Miembros de la OMS por subregión, clasiﬁcados según el estrato de 
+mortalidad (basado en el Informe sobre la salud en el mundo 2002) …………95
+ANEXO 2. Proporción de la población en cada categoría de riesgo, por subregión de la OMS …97
+ANEXO 3. Ejemplo de tabla de predicción del riesgo de la OMS/ISH, para su uso  
+cuando sea posible medir la concentración de colesterol………………………101
+ANEXO 4. Ejemplo de tabla de predicción del riesgo de la OMS/ISH,  
+para su uso cuando no sea posible medir la concentración de colesterol ………103
+ANEXO 5. Métodos de elaboración de los diagramas de predicción del riesgo de la OMS/ISH …105
+ANEXO 6. Comité de Formulación de Directrices ………………………………………107
+ANEXO 7. Revisores ……………………………………………………………………109
+
+
+=== pág. PDF 31 ===
+PARTE 2
+Recomendaciones 
+para la prevención 
+de las enfermedades
+cardiovasculares
+PARTE 2
+Recomendaciones 
+para la prevención 
+de las enfermedades
+cardiovasculares
+
+
+=== pág. PDF 32 ===
+Niveles de comprobación científica 
+y grados de las recomendaciones
+En el cuadro 5 se presentan las recomendaciones para la prevención de las enfermedades
+cardiovasculares, dependiendo del riesgo total individual. Los niveles de comprobación
+cientíﬁca y la fuerza de las diversas recomendaciones se indican de la siguiente manera (13). 
+CUADRO 5. Niveles de comprobación cientíﬁca
+Datos de ensayos clínicos Datos de los factores de riesgo conductuales 
+1++ Metanálisis de gran calidad, revisiones
+sis
+
+=== pág. PDF 33 ===
+Grados de las recomendaciones
+Nota: El grado de las recomendaciones se relaciona con el nivel de comprobación
+cientíﬁca de los datos en los que se basan las recomendaciones. No reﬂeja la importancia
+clínica de la recomendación. 
+A. Hay datos probatorios sólidos que permiten recomendar un modelo de atención.
+Al menos un metanálisis, una revisión sistemática de ensayos controlados aleatorizados
+o ensayo controlado aleatorizado caliﬁcado como 1++ y directamente aplicable a la
+población destinataria
+
+=== pág. PDF 34 ===
+Recomendaciones
+CUADRO 6. Prevención de las enfermedades cardiovasculares según el riesgo
+individual total
+a Excluidas las personas con coronariopatía, enfermedad cerebrovascular y vasculopatía periférica establecidas. 
+b Para promover cambios del comportamiento se necesitan medidas normativas que creen entornos propicios para el abandono del consumo de 
+tabaco, la realización de actividad física y el seguimiento de regímenes alimentarios saludables; beneﬁciarán a toda la población. En cuanto a 
+
+=== pág. PDF 35 ===
+c Una unidad (copa) = 250 ml de cerveza (5% de alcohol), 100 ml de vino (10% de alcohol), 25 ml de licor (40% de alcohol).
+Riesgo de sufrir un 
+episodio cardiovascular
+en los próximos 
+10 años > 30%
+Riesgo de sufrir un 
+episodio cardiovascular
+en los próximos 
+10 años del 20%–30%
+Riesgo de sufrir un 
+episodio cardiovascular
+en los próximos 
+10 años del 10%–20%
+Riesgo de sufrir un 
+episodio cardiovascular
+en los próximos 
+10 años < 10%
+CAMBIOS ALIMENTARIOS
+Se alentará ﬁrmemente a todos las person
+
+=== pág. PDF 36 ===
+d Los datos probatorios de dos metanálisis recientes indican que los betabloqueadores son inferiores a los antagonistas del calcio y los inhibidores 
+de la ECA en lo que atañe a la reducción de la frecuencia de la variable de valoración principal. Además, los betabloqueadores se toleran 
+peor que los diuréticos (véase la sección 4 de la parte III). La mayoría de estos datos probatorios provienen de ensayos donde el atenolol fue el 
+betabloqueador utilizado. 
+e La reducción de la presión arterial
+
+=== pág. PDF 37 ===
+f Es previsible que la reducción de la colesterolemia en un 20% (aproximadamente 1 mmol/l) con tratamiento con estatinas produzca un beneﬁcio
+del 30% en cuanto a la mortalidad por cardiopatía coronaria, cualquiera que sea el riesgo absoluto anterior al tratamiento. Sin embargo, puede
+que esto no resulte costo–efectivo si se aplica a la población general. Conllevará un aumento de la proporción de la población adulta tratada con
+estatinas. Incluso en algunos entornos con recursos elevados, la prác
+
+=== pág. PDF 38 ===
+Riesgo de sufrir un
+episodio cardiovascular
+en los próximos 
+10 años > 30%
+Riesgo de sufrir un
+episodio cardiovascular
+en los próximos 
+10 años del 20-30%
+Riesgo de sufrir un
+episodio cardiovascular
+en los próximos 
+10 años del 10-20%
+Riesgo de sufrir un
+episodio cardiovascular
+en los próximos 
+10 años < 10%
+Las personas de esta 
+categoría de riesgo
+deben recibir ácido 
+acetilsalicílico en dosis
+baja. (1++, A)
+En las personas de 
+esta categoría de riesgo 
+cardiovascular, no hay
+certeza respecto 
+
+=== pág. PDF 39 ===
+PARTE3
+Base de las 
+recomendaciones
+(los mejores datos
+probatorios
+disponibles)
+
+
+=== pág. PDF 40 ===
+1. Modificación del comportamiento
+Hay poca controversia acerca de los beneﬁcios que tienen para la salud cardiovascular el
+hecho de no consumir tabaco, llevar un régimen alimentario bien equilibrado, mantener el
+bienestar mental, realizar regularmente ejercicio y mantenerse activo, tal como han demostrado
+grandes estudios de cohortes. Estos comportamientos relativos a la salud también desempeñan
+una función causal en otras enfermedades no transmisibles, como el cáncer, las enfermedades
+respirat
+
+=== pág. PDF 41 ===
+(-2,9 mmHg; IC del 95%: -3,1 a -2,7 mmHg), la prevalencia del tabaquismo (-4,2%; IC 
+del 95%: -4,8 a -3,6%) y la colesterolemia (-0,08 mmol/l; IC del 95%: -0,1 a -0,06 mmol/l).
+Sin embargo, no fue posible determinar si estos cambios fueron el resultado de los tratamientos
+farmacológicos concomitantes o de la regresión a la media. De ser reales, estas reducciones
+son importantes, ya que incluso pequeñas disminuciones en los factores de riesgo importantes
+se han acompañado de una reducción del rie
+
+=== pág. PDF 42 ===
+efecto ni el tiempo necesario para lograr resultados beneﬁciosos. Algunos estudios indican
+que, unos diez años después de dejar de fumar, el riesgo de mortalidad por cardiopatía
+coronaria se reduce, equiparándose al de las personas que nunca han fumado (109, 110, 
+117, 118); otros artículos indican que se requiere mucho más tiempo (119). También se ha
+demostrado que los fumadores de cigarrillos que pasan a fumar puros o a fumar en pipa
+(119), así como los que siguen consumiendo cigarrillos pero 
+
+=== pág. PDF 43 ===
+Las intervenciones descritas pueden ser menos eﬁcaces si se aplican en poblaciones expuestas
+a la publicidad generalizada del tabaco, al patrocinio de actividades deportivas por la industria
+tabacalera, a productos de tabaco de bajo costo y a inadecuadas políticas gubernamentales de
+control del tabaco. Hay indicios de que el consumo de tabaco disminuye notablemente a
+medida que aumenta el precio de los productos del tabaco. Las prohibiciones de anunciar
+productos del tabaco en lugares públicos y
+
+=== pág. PDF 44 ===
+El consumo elevado de grasas (más de un tercio de las calorías totales) generalmente aumenta
+la ingesta de grasas saturadas y se acompaña de un consumo excesivo de calorías y aumento
+de peso. El consumo de pocas grasas y aceites (menos de una quinta parte de las calorías
+totales) aumenta el riesgo de ingesta insuﬁciente de vitamina E y de ácidos grasos esenciales, 
+y puede contribuir a que se produzcan cambios desfavorables en el C-HDL y los triglicéridos
+(154). También se ha demostrado que la s
+
+=== pág. PDF 45 ===
+(104, 161, 163, 164). Entre los mecanismos de la función cardioprotectora se encuentran la
+modiﬁcación del lipidograma, la reducción de la tendencia trombótica y efectos
+antihipertensivos, antiinﬂamatorios y antiarrítmicos (165–168). 
+Una revisión sistemática mostró un beneﬁcio signiﬁcativo de la suplementación de 
+ácidos grasos omega 3 mediante el consumo de pescado en la morbilidad y mortalidad
+cardiovascular en pacientes con cardiopatía coronaria (169, 170). Estudios de cohortes que
+analizaro
+
+=== pág. PDF 46 ===
+0,6 a 1,6 mmHg) (175). La fase 2 de los ensayos de los estudios de prevención de la
+hipertensión también ha documentado que una ingesta reducida de sodio puede prevenir 
+la hipertensión (178). 
+En un metanálisis de intervenciones alimentarias para modiﬁcar la ingesta de sal, que incluía
+17 ensayos controlados aleatorizados en sujetos hipertensos y 11 en personas con presión
+arterial normal, una reducción de 100 mmol (6 g) por día en la ingesta de sal se acompañó 
+de una disminución de la presión
+
+=== pág. PDF 47 ===
+al cabo de 13 a 60 meses; la excreción de sodio en orina de 24 horas disminuyó 35,5 mmol 
+(IC del 95%: 23,9 a 47,2 mmol). No se relacionaron el grado de reducción de la ingesta de
+sodio y el cambio de la presión arterial. 
+Está claro que las intervenciones enérgicas, en particular las estrategias dietéticas para detener
+la hipertensión (DASH) (182), son capaces de reducir la ingesta de sal y la presión arterial.
+No obstante, tales intervenciones no serían fáciles de ejecutar a gran escala y a la
+
+=== pág. PDF 48 ===
+Joshipura et al. (185) evaluaron la asociación entre el consumo de frutas y verduras y el riesgo
+de cardiopatía coronaria en el Nurses' Health Study (Estudio de Salud de las Enfermeras)
+y el Health Professionals' Follow-Up Study (Estudio de Seguimiento de los Profesionales
+Sanitarios). En estos dos estudios, se sometió a seguimiento a 84.251 mujeres de 34 a 59
+años durante 14 años y a 42.148 hombres de 40 a 75 años durante 8 años. Al comienzo del
+estudio, a ninguno de ellos se le habían diagnost
+
+=== pág. PDF 49 ===
+suele ser inadecuado. Las inferencias que puedan hacerse a partir de estos estudios necesariamente
+han de ser cautelosas. 
+Un régimen alimentario cardioprotector debe constar de alimentos variados y ha de tener
+cuatro metas principales: un régimen alimentario general saludable, un peso corporal
+saludable, un perﬁl lipídico recomendable y una presión arterial aconsejable. Hay sólidos
+datos de estudios observacionales de que la reducción de la ingesta total de grasa (a menos del
+30% de las caloría
+
+=== pág. PDF 50 ===
+Varios metanálisis han examinado la asociación entre la actividad física y las enfermedades
+cardiovasculares (197–202). Berlin y Colditz (200) encontraron un riesgo relativo combinado
+de muerte por cardiopatía coronaria de 1,9 (IC del 95%: 1,6 a 2,2) en los sujetos con
+trabajos sedentarios en comparación con los que tenían trabajos activos. Un metanálisis de
+estudios en mujeres indicó que la actividad física presentaba una relación dosis-respuesta con
+la reducción del riesgo de enfermedades card
+
+=== pág. PDF 51 ===
+primaria de salud. La segunda revisión consideró solo los estudios realizados en el marco de 
+la atención primaria de salud y encontró que las intervenciones breves produjeron mejoras
+moderadas a corto plazo del grado de actividad física notiﬁcado por los propios sujetos (214).
+En 12 de 15 ensayos controlados aleatorizados y estudios semiexperimentales, la intervención
+tuvo lugar durante una visita regular de atención primaria de salud, y caminar fue la actividad
+que se recomendó con mayor frecu
+
+=== pág. PDF 52 ===
+repercusión del adelgazamiento a largo plazo en las tendencias de la morbilidad y la
+mortalidad cardiovasculares. 
+En un examen de los datos de 24 estudios de observación prospectivos, Blair y Brodney 
+(229) encontraron que la actividad física regular reducía muchos de los riesgos para la salud
+asociados al sobrepeso y a la obesidad. Las personas obesas físicamente activas tienen menor
+morbilidad y mortalidad que quienes tienen un peso normal pero son sedentarias; la
+inactividad física y una deﬁ
+
+=== pág. PDF 53 ===
+(232–240). Las personas que consumen alcohol en gran medida tienen una mortalidad alta
+por todas las causas y por enfermedades cardiovasculares, incluidos el accidente cerebrovascular
+y la muerte súbita. Además, pueden sufrir problemas psicológicos, sociales y de otro tipo
+relacionados con el consumo elevado de alcohol (237-240). 
+Un metanálisis de 28 estudios de cohortes del consumo de alcohol y la cardiopatía coronaria
+indicó que el riesgo disminuyó cuando el consumo aumentó de 0 a 20 g/día (R
+
+=== pág. PDF 54 ===
+También es importante señalar que el consumo de alcohol se asocia a una gama amplia de
+problemas médicos y sociales, incluidos los traumatismos por accidentes de tránsito. Algunos
+individuos se encuentran también en riesgo de progresión a un consumo de alcohol problemático.
+Otros riesgos asociados al consumo moderado de alcohol son la fetopatía alcohólica, el
+accidente cerebrovascular hemorrágico, el cáncer de colon y el cáncer de mama femenino
+(237, 245). En consecuencia, desde el punto de vist
+TÍTULOS: 2. Factores psicosociales
+
+=== pág. PDF 55 ===
+social para la depresión, tampoco encontró ninguna repercusión (254). La depresión afecta
+negativamente a la calidad de vida (255, 256). Se ha demostrado que el tratamiento
+antidepresivo mejora de manera signiﬁcativa la calidad de vida y el funcionamiento en los
+pacientes con depresión recidivante que son hospitalizados con síndromes coronarios agudos
+(257, 258). 
+Kivimäki et al. (255), en un estudio prospectivo de cohortes de 25,6 años de duración
+realizado en Finlandia, encontraron que los tra
+TÍTULOS: 3. Intervenciones orientadas a múltiples
+
+=== pág. PDF 56 ===
+se utilizó la orientación o la educación sanitaria, con o sin tratamiento farmacológico, y que
+pretendían inﬂuir en varios factores de riesgo cardiovascular (tabaquismo, régimen alimentario,
+actividad física, presión arterial y colesterol en la sangre). En general, se observaron reducciones
+moderadas de la prevalencia de tabaquismo, y de la presión arterial sistólica, la presión
+arterial diastólica y el colesterol en la sangre. Los estudios con los mayores niveles iniciales 
+de prevalencia de ta
+TÍTULOS: 4. Disminución de la presión arterial
+
+=== pág. PDF 57 ===
+Casi todos los ensayos clínicos han conﬁrmado los beneﬁcios del tratamiento antihipertensivo
+con cifras de presión arterial ≥ 160 mmHg (sistólica) y ≥ 100 mmHg (diastólica),
+independientemente de la presencia de otros factores de riesgo cardiovascular (264, 268). 
+Los datos de estudios de observación apoyan la reducción de estos umbrales de presión
+arterial sistólica y diastólica (269, 270). 
+Varios ensayos en pacientes de alto riesgo cardiovascular (271–273) han conﬁrmado estos datos
+observacio
+
+=== pág. PDF 58 ===
+Elección del tratamiento farmacológico inicial
+Desde 1967 se han realizado muchos ensayos controlados aleatorizados para comparar 
+los efectos de los diuréticos, betabloqueadores y antagonistas del calcio con un placebo en
+pacientes hipertensos (264, 286, 287). Estos ensayos han demostrado que disminuye tanto 
+la mortalidad como la morbilidad cardiovascular con las tres clases de medicamentos. 
+Se han publicado metanálisis de los datos de ensayos controlados aleatorizados que compararon
+inhibido
+
+=== pág. PDF 59 ===
+En el ensayo LIFE (75), que incluyó a pacientes con hipertroﬁa ventricular izquierda,
+evidenciada en el electrocardiograma, el tratamiento basado en un bloqueador del receptor 
+de la angiotensina (BRA) fue más protector frente a la variable de valoración cardiovascular
+compuesta que el tratamiento a base de un betabloqueador, pese a que las reducciones de 
+la presión arterial fueron muy similares. Los beneﬁcios se atribuyeron en gran parte a la
+protección frente al accidente cerebrovascular y fu
+
+=== pág. PDF 60 ===
+A la hora de elegir un tratamiento antihipertensivo, existen varias indicaciones ineludibles
+especíﬁcas (cuadro 7). A falta de cualquier indicación convincente, y cuando no se hayan
+producido efectos adversos graves (cuadro 8), los datos de investigación actuales, procedentes
+de ensayos comparativos de la eﬁcacia y los desenlaces cardiovasculares, respaldan el uso de
+cualquiera de las siguientes clases de medicamentos como tratamiento inicial: inhibidores 
+de la ECA, antagonistas del calcio o di
+
+=== pág. PDF 61 ===
+CUADRO 7. Indicaciones ineludibles, contraindicaciones y advertencias referentes a
+determinados antihipertensivos 
+Clase de 
+medicamento 
+Afección Referencia y grado de
+recomendación 
+Contraindicaciones
+absolutas 
+Advertencias 
+Inhibidores de la
+ECAa, b
+Embarazo
+Estenosis bilateral
+de la arteria renal
+Hiperpotasemia 
+Bloqueadores 
+del receptor de la 
+angiotensina b 
+Embarazo
+Estenosis bilateral
+de la arteria renal 
+Hiperpotasemia 
+Antagonistas del
+calcio
+(dihidropiridina) 
+Ancianos con 
+hiperten
+
+=== pág. PDF 62 ===
+Clase de 
+medicamento 
+Afección Referencia y grado de
+recomendación 
+Contraindicaciones
+absolutas 
+Advertencias 
+Diuréticos Gota 
+Betabloqueadores Bloqueo cardíaco de
+grado alto
+Bradicardia grave 
+(< 50/min)
+Enfermedad 
+pulmonar 
+obstructiva
+Raynaud 
+Insuﬁciencia
+cardíaca
+Vasculopatía
+periférica,
+Diabetes 
+(excepto con
+cardiopatía 
+coronaria) 
+Alfabloqueadores Hipertroﬁa 
+prostática benigna 
+Incontinencia 
+urinaria 
+Insuﬁciencia
+cardíaca 
+congestiva 
+Agonista
+adrenérgico alfa
+central
+Embarazo 
+(
+
+=== pág. PDF 63 ===
+CUADRO 8. Principales efectos adversos de los antihipertensivos
+a Fuente: ref. 317.
+Clase de medicamento Principales efectos adversos 
+Inhibidores de la ECA Tos seca, disfunción renal en pacientes con deterioro
+de la función renal 
+Bloqueadores del receptor de la angiotensina Aumento de las concentraciones de las enzimas 
+hepáticas 
+Antagonistas del calcio (dihidropiridinas) Cefalea, palpitaciones, exantema, edema gravitacional 
+Diuréticos (tiazídicos) Sequedad de boca, sed, calambres musculares
+
+=== pág. PDF 64 ===
+5. Reducción de los lípidos
+Problema
+¿El tratamiento con estatinas reduce el riesgo cardiovascular? 
+Pruebas
+Muchos estudios han revelado que los beneﬁcios del tratamiento hipocolesterolemiante
+dependen del grado inicial de riesgo cardiovascular: cuanto mayor sea el riesgo total, mayor
+será el beneﬁcio. Esto se debe a que las reducciones relativas del riesgo como consecuencia de
+la disminución de los lípidos son aproximadamente las mismas en diferentes niveles de riesgo
+cardiovascular. 
+Ha sido 
+
+=== pág. PDF 65 ===
+con pravastatina, en dosis de 20–40 mg/d, o a la atención habitual (320). Se trató de un
+ensayo de la prevención primaria y secundaria, en el que el 14% de los pacientes tenían 
+una coronariopatía previa y el 35% eran diabéticos. En comparación con el placebo, la
+pravastatina produjo solo una reducción moderada de los lípidos: el colesterol total
+disminuyó un 10% y el C-LDL un 17%. Durante un período de seguimiento medio de 
+4,8 años, la pravastatina administrada además del antihipertensivo no r
+
+=== pág. PDF 66 ===
+en el momento del estudio. Los episodios agudos de cardiopatía coronaria disminuyeron un
+36% (IC del 95%: 9% al 55%), las revascularizaciones coronarias un 31% (IC del 95%:
+16% al 59%) y los accidentes cerebrovasculares un 48% (IC del 95%: 11% al 69%). La
+atorvastatina redujo la tasa de mortalidad un 27% (IC del 95%: 1% al 48%; P = 0,059). 
+El estudio ALERT (Assessment of Lescol in Renal Transplantation) investigó los efectos del
+tratamiento con estatinas en variables de valoración cardiacas y r
+
+=== pág. PDF 67 ===
+prevención de la aterosclerosis de Kuopio, un ensayo en el que cerca del 10% de los sujetos
+tenían antecedentes de infarto de miocardio (330) y que no fue incluido en el metanálisis
+más reciente. 
+Vrecer et al. (331) efectuaron un metanálisis para calcular la reducción del riesgo relativo 
+de determinados desenlaces clínicos (episodios coronarios, accidentes cerebrovasculares, y
+mortalidad de causa cardiovascular, no cardiovascular y por todas las causas) asociados al
+tratamiento con estatinas e
+
+=== pág. PDF 68 ===
+la mayoría de los ensayos estaban sanos y tenían concentraciones de lípidos por encima 
+de la media. En algunos ensayos, los participantes tenían hipertensión, diabetes 
+o cardiopatía isquémica. Los resultados de estos estudios mostraron que la simvastatina 
+(40 mg/d), la lovastatina (40 mg/d) y la atorvastatina (10 mg/d) redujeron la concentración
+de C-LDL cerca del 37%, independientemente de la concentración previa al tratamiento. 
+Se calculó que las estatinas disminuyeron los episodios de car
+
+=== pág. PDF 69 ===
+cardiovascular, mostraron reducciones relativas del riesgo similares a las de sujetos más
+jóvenes. Aunque hay pocos motivos para pensar que los efectos serían diferentes en personas
+de origen no europeo y con similares riesgos iniciales de enfermedad cardiovascular y perﬁles
+lipídicos semejantes, es preciso efectuar investigaciones para examinar los efectos del
+tratamiento hipolipidemiante en otros grupos raciales. La conclusión general es que los
+beneﬁcios absolutos del tratamiento con estatina
+
+=== pág. PDF 70 ===
+(5.806 pacientes) tenía más de 70 años. La reducción de los episodios vasculares graves fue
+tan marcada en estos pacientes ancianos como en los menores de 65 años. Sin embargo, 
+hubo un exceso aparente de cáncer cutáneo distinto del melanoma en el grupo tratado con
+simvastatina en comparación con el grupo del placebo (2,4% frente al 2,0%; P = 0,06). 
+En el Scandinavian Simvastatin Survival Study (342), contrajeron cáncer de piel distinto del
+melanoma 21 pacientes del grupo de las estatinas y 7 e
+
+=== pág. PDF 71 ===
+una concentración de colesterol dada (321). Por lo tanto, en entornos con recursos limitados
+es posible que no sea necesario hacer un control continuo de las concentraciones de lípidos
+en sangre. 
+Los ensayos de prevención primaria (320, 322, 323) han demostrado que los pacientes con 
+el mayor riesgo total de sufrir episodios cardiovasculares obtuvieron el mayor beneﬁcio del
+tratamiento con estatinas. Por tanto, el tratamiento se orientará al grupo con el mayor 
+riesgo total, y no simplemente a 
+TÍTULOS: 6. Costo–efectividad, factibilidad e implicaciones
+
+=== pág. PDF 72 ===
+En el caso de los hipolipidemiantes, en general, los ensayos de la prevención primaria han
+aportado datos que prueban que la reducción de los lípidos con una estatina es justiﬁcable en
+función de riesgos y beneﬁcios, y es costo–efectivo en sujetos con un riesgo elevado de sufrir
+enfermedades cardiovasculares (≥ 20% en los próximos 10 años, equivalente a un riesgo de
+cardiopatía coronaria ≥ 15% en el mismo período [346]). La norma de tratamiento deberá
+especiﬁcar qué riesgo total de enfermedades 
+TÍTULOS: 7. Control de la glucemia
+
+=== pág. PDF 73 ===
+diabetes también tienen peor pronóstico que los no diabéticos (357, 358). 
+Datos epidemiológicos ﬁdedignos también indican que la asociación entre la glucemia y 
+las enfermedades cardiovasculares empieza antes de que se maniﬁeste la diabetes (357-361).
+En un metanálisis de sujetos no diabéticos, los que presentaban las concentraciones de
+glucosa más elevadas tenían un riesgo relativo de episodios de enfermedad cardiovascular 
+de 1,26 en comparación con los que tenían la menor glucemia. Esto indi
+
+=== pág. PDF 74 ===
+En la mayoría de las circunstancias, la metformina es el medicamento preferido para el
+tratamiento inicial de pacientes obesos con diabetes de tipo II e hiperglucemia leve o
+moderada (370). 
+En cada paciente se considerará el riesgo de hipoglucemia a la hora de determinar qué nivel
+de HbA1c se pretende alcanzar, en especial en los tratados con insulina y los que padecen
+diabetes de tipo I. El personal sanitario debe ser consciente de que el control glucémico
+intensivo aumenta el riesgo de hipogl
+TÍTULOS: 8. Tratamiento con ácido acetilsalicílico
+
+=== pág. PDF 75 ===
+el seguimiento se prolongó durante 10 años. El ácido acetilsalicílico no tuvo ningún efecto
+signiﬁcativo en el riesgo de infarto de miocardio. Sin embargo, el riesgo de accidente
+cerebrovascular en el grupo tratado fue un 17% menor (RR: 0,83; IC del 95% 0,69 a 0,99; 
+P = 0,04). La razón de estos diferentes resultados en las mujeres quizá sea, sencillamente, 
+que el estudio tenía grandes carencias de potencia en lo que respecta a algunos episodios de
+enfermedad cardiovascular, debido al menor rie
+
+=== pág. PDF 76 ===
+Balance de riesgo y beneficios 
+Cuando se considera el uso de ácido acetilsalicílico, deben compararse los beneﬁcios y los
+posibles riesgos relacionados con su uso, en particular el riesgo de accidente cerebrovascular
+hemorrágico, aunque también el de hemorragia digestiva. Un metanálisis de la Antiplatelet
+Trialists Collaboration demostró que, cuando el riesgo de padecer una enfermedad
+cardiovascular es bajo, los beneﬁcios del ácido acetilsalicílico son similares a los riesgos de
+hemorragia grav
+TÍTULOS: 9. Combinaciones de dosis fijas
+
+=== pág. PDF 77 ===
+acetilsalicílico en los hombres ha sido demostrada (387), el estudio de la salud de la mujer
+recientemente concluido no descubrió ninguna diferencia en la mortalidad por todas las
+causas o el infarto de miocardio mortal y no mortal entre los grupos de mujeres tratadas 
+con 100 mg de ácido acetilsalicílico en días alternos y las que recibieron placebo (388).
+Además, aunque los datos de estudios observacionales apuntan a una posible asociación
+causal entre el aumento de las concentraciones plasmát
+
+=== pág. PDF 78 ===
+10. Tratamiento hormonal
+Problema
+¿El tratamiento restitutivo hormonal reduce el riesgo cardiovascular? 
+Prueba
+Con arreglo a los datos de los estudios de observación (400), el tratamiento hormonal se ha
+usado para la prevención de las enfermedades cardiovasculares, la osteoporosis y la demencia.
+Esta práctica se ha puesto en duda después de publicación de los resultados de varios ensayos
+clínicos aleatorizados, que no mostraron ninguna protección coronaria, y de la Women's
+Health Initiative (39

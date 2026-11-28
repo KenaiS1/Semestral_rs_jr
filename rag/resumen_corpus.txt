@@ -1,0 +1,543 @@
+
+===== 9789275125281_eng.pdf =====
+Páginas: 53 | Casi sin texto: 1
+Sin marcadores. Primeras 12 páginas:
+--- pág. 1 ---
+WHF Advocacy Award in
+Cardiovascular Health
+The HEARTS Initiative
+is the 2021 recipient of
+World Heart Federation
+Organizational Excellence
+Award for Hypertension
+Prevention and Control
+The HEARTS Initiative
+is the 2019 recipient of
+World Hypertension League
+
+--- pág. 2 ---
+
+--- pág. 3 ---
+i
+HEARTS in
+the Americas
+Guide and essentials 
+for implementation
+Washington, D.C., 2022
+--- pág. 4 ---
+ii
+HEARTS in the Americas: Guide and Essentials for Implementation
+© Pan American Health Organization, 2022
+ISBN: 978-92-75-12528-1 (pdf)
+ISBN: 978-92-75-12529-8 (print)
+Some rights reserved. This work is available under the Creative Commons Attribution-Non-
+Commercial-ShareAlike 3.0 IGO license (CC BY-NC-SA 3.0 IGO); https://creativecom-
+mons.org/licenses/by-nc-sa/3.0/igo).
+ 
+Under the terms of this license, this work may be copied, redistributed, and adapted for 
+non-commercial purposes, provided the new work is issued using the same or equivalent 
+Creative Commons license and it is appropriately cited, as indicated below. In any use of 
+this work, there should be no suggestion that the Pan American Health Organization 
+(PAHO) endorses any speciﬁc organization, product, or service. Use of the PAHO logo is not 
+permitted.
+Adaptations: If this work is adapted, the following disclaimer should be added along with 
+the suggested citation: “This is an adaptation of an original work by the Pan American 
+Health Organization (PAHO). Views and opinions expressed in the adaptation are the sole 
+responsibility of the author(s) of the adaptation and are not endorsed by PAHO.”
+Translation: If this work is translated, the following disclaimer should be added along with 
+the suggested citation: “This translation was not created by the Pan American Health 
+Organization (PAHO). PAHO is not responsible for the content or accuracy of this translation.”
+Suggested citation. HEARTS in the America
+--- pág. 5 ---
+iii
+Contents
+Contents .................................................................................................................
+Acknowledgments ............................................................................................
+Abbreviations and Acronyms .......................................................................
+Introduction ..........................................................................................................
+    Purpose ....................................................................................................................................
+    
+What has been the progress in the implementation of the
+HEARTS in the Americas Initiative? ...........................................................
+    What is the Global Hearts initiative? .......................................................................
+    What is the HEARTS Technical Package? ............................................................
+    What is HEARTS in the Americas? ............................................................................
+    What are the main elements that underlie a successful
+    implementation of HEARTS? .......................................................................................
+    What are the scenarios for which HEARTS was designed? .......................
+    How long would it take to see results from successful
+    implementation of HEARTS? ...........................................................
+--- pág. 6 ---
+iv
+New tools to support implementation – just released! ....................
+    Standardized Treatment Protocol Enhancement Assessment .............
+    New Cardiovascular Risk Calculator Available Online ................................
+    HEARTS in the Americas regulatory pathway towards the exclusive
+    use of validated blood pressure measuring devices ....................................
+    
+New virtual courses ..........................................................................................
+    Virtual Course on accurate automated blood pressure measurement
+    New Hypertension control drivers' virtual course ..........................................
+HEARTS Monitoring and Evaluation System ........................................
+    What is the Monitoring and Evaluation Framework for HEARTS
+    based on? ..............................................................................................................................
+Hypertension Control Drivers and Maturity and Performance
+Indexes ..................................................................................................................
+    Scorecards ...........................................................................................................................
+    HEARTS in the Americas Performance Index .................................................
+HEARTS resources ............................................................................................
+References .
+--- pág. 7 ---
+v
+Acknowledgments
+The publication HEARTS in the Americas: Guide and essentials for 
+implementation is based on the experiences of the Pan American 
+Health Organization (PAHO) and Ministries of Health implementing 
+the HEARTS in the Americas Initiative. Thus, acknowledgments are 
+due to the dedicated staff at the Ministries of Health and to the focal 
+points in the PAHO/WHO country ofﬁces of the ﬁrst cohorts of 
+countries: Argentina, Barbados, Chile, Colombia, Cuba, Dominican 
+Republic, Ecuador, Mexico, Panama, Peru, Trinidad and Tobago, and 
+Saint Lucia.
+Special acknowledgment is given to: Javier Maldonado Figueredo, 
+who contributed substantially to the drafting of the document; and 
+the reviewers who provided substantive comments on the document: 
+Olivia Braithwaite, Stephanie Guerre, Patrice Lawrence-Williams, 
+Taraleen Malcolm, Vivian Perez, Karen Roberts, Gonzalo Rodriguez, 
+Keva Thompson, and Natasha Sobers, and the ﬁnal revision of 
+Anselm Hennis and Silvana Luciani. 
+The ﬁnal document was written by Gloria Giraldo with the contributions 
+of the HEARTS in the Americas team: Angelo Gamarra, Libardo 
+Rodriguez, Yenny Rodriguez, Andres Rosende and Cintia Lombardi 
+under the technical coordination of Pedro Ordunez.
+--- pág. 8 ---
+vi
+Abbreviations and
+Acronyms
+CVD   cardiovascular disease 
+LMIC             Low and Middle Income Countries
+MOH   ministry of health
+NCD              noncommunicable disease 
+PAHO  Pan American Health Organization 
+PHC   primary health care
+WHL  World Hypertension League
+WHO  World Health Organization 
+--- pág. 9 ---
+1
+The World Health Organization (WHO) launched the Global Hearts 
+Initiative and its HEARTS Technical Package in 2016. Its aim is to 
+improve clinical preventive services in primary health care (PHC) 
+using highly effective, scalable, sustainable, and proven interventions. 
+As the WHO Regional Ofﬁce for the Americas, the Pan American 
+Health Organization (PAHO) is developing and coordinating the 
+HEARTS in the Americas Initiative with a clear vision: By 2025, 
+HEARTS will be the institutionalized model for cardiovascular disease 
+risk management, including hypertension, diabetes, and dyslipidemia 
+in primary health care in the Americas.
+The HEARTS in the Americas Initiative is entering its sixth year of 
+implementation, having expanded from the original cohort of 4 to 
+22 countries implementing the HEARTS model. The accumulation 
+of knowledge, practices, and experiences from the ﬁeld and from 
+different levels of implementation has been compiled in this new 
+Guide and Essentials for Implementation. 
+This manual complements the WHO HEARTS technical package 
+Implementation Guide.(1)               It expands on speciﬁc lessons 
+learned from the systematic implementation of HEARTS in the 
+Americas. Strategic implementation requires coordination across 
+ministry of health (MOH) departments, stakeholders, partner 
+agencies, scientiﬁc societies, and academic institutions. Documenting 
+the implementation and scale-up experiences of countries in the 
+Americas is timely to propel forwa
+--- pág. 10 ---
+2
+The people who will ﬁnd this manual most useful are:
+    
+ PAHO/WHO country ofﬁce focal points 
+ Ministry of health staff assigned to the HEARTS Initiative 
+ Members of the HEARTS national and local coordinating teams 
+ HEARTS consultants
+ Local implementers of the HEARTS Initiative
+ Any parties interested in the implementation of HEARTS
+--- pág. 11 ---
+3
+Figure 1. Implementation of HEARTS in the Americas Initiative since 2014 
+What has been the progress in the
+implementation of the HEARTS in 
+the Americas Initiative?
+BRAZIL
+BRITISH VIRGIN
+ISLANDS
+SAINT LUCIA
+BARBADOS
+TRINIDAD AND
+TOBAGO
+CHILE
+CUBA
+DOMINICAN
+REPUBLIC
+BOLIVIA
+ARGENTINA
+PERU
+COLOMBIA
+MEXICO
+DOMINICA
+THE BAHAMAS
+ECUADOR
+GUATEMALA
+COSTA RICA
+ PANAMA
+EL SALVADOR
+GUYANA
+SURINAME
+
+--- pág. 12 ---
+4
+At the beginning of 2022, 22 countries in the Americas were 
+implementing HEARTS in different phases of development, 
+including the new countries that joined the initiative during the 
+challenging years of the COVID-19 pandemic. MOHs are 
+implementing a set of interventions using a phased approach: 
+Formation of a national coordination team; selection of a core set 
+of high-quality anti-hypertensive medications and a mechanism 
+to ensure its procurement; development of a standardized, 
+evidence-based hypertension treatment protocol and 
+comprehensive clinical pathway; initiation of implementation of 
+task-sharing in a team-based approach in the primary care level; 
+and development and implementation of a registry and 
+monitoring and evaluation system for clinical follow-up and 
+monitoring of progress.
+At its inception, the Initiative completed its proof of concept in 
+Barbados and started a rollout in Colombia, Chile, and Cuba 
+where preliminary results veriﬁed that the HEARTS model works, 
+is acceptable to patients, providers, and funders, and improves 
+the coverage of the program and the control of hypertension.(2)
+Table 1: HEARTS in the Americas 2016-2021
+COHORT YEAR COUNTRIES
+1 2016 Barbados
+Chile
+Colombia
+Cuba
+2 2018 Argentina
+Ecuador
+Panama
+Trinidad and Tobago
+3 2019 Dominican Republic
+Mexico
+Peru
+Saint Lucia
+4 2020 Plurinational State of Bolivia
+Brazil
+British Virgin Islands
+Guyana
+5 2021 - 2022 Costa Rica
+Dominica
+El Salvador
+Guatemala
+Suriname
+The Bahamas
+
+Páginas por tema (número de página del PDF):
+  tabaco: [13, 14, 15, 51]
+  presion: [6, 15, 19, 34, 39, 40, 41, 42, 43, 44, 45, 49, 50, 51, 52]
+  glucosa: [9, 13, 14, 15, 19, 43, 44]
+  peso: []
+  alimentacion: [13, 14]
+  actividad: [13]
+
+===== clinica-dm2-ot-4916minsa.pdf =====
+Páginas: 1 | Casi sin texto: 0
+Sin marcadores. Primeras 12 páginas:
+--- pág. 1 ---
+TRATAMIENTO FARMACOLÓGICO
+Con enfermedad cardiovascular o renal
+Metformina 850mg
+2 veces al día + iSGLT2
+3 mes
+3
+Metformina 850mg 2 veces al día
++ iSGLT2 + Gliclazida 80mg 1 vez al día
+3 mes
+3
+3 mes
+3 Metformina 850 mg 2 veces al día 
++ iSGLT2 + Gliclazida 80mg 2 veces al día
+Esquemas complejos de insulina que no alcance la meta.
+Complicaciones que ameritan seguimiento
+especializado (Pie diabético. nefropatía, retinopatía, 
+neuropatía, cardiopatías).
+Contra referir al primer nivel de atención.
+Los pacientes con mayor complejidad, atendidos en urgencias o pluripatológicos 
+serán seguidos por una especialidad básica (Medicina Interna o Medicina Familiar)
+EVITAR LA DUPLICIDAD DE LA ATENCIÓN
+Hipoglicemias severas y
+a repetición.
+Cetoacidosis
+diabética o coma.
+Criterios de
+referencia al segundo y 
+tercer nivel de atención
+Control, 
+Seguimiento y tamizaje
+de complicaciones
+Pacientes difíciles de alcanzar la meta terapéutica, con 
+alteraciones y complicaciones que no se pueden resolver 
+en el primer nivel de atención.
+Adultos asintomáticos de 30 años o más, anualmente.
+Adultos con sobrepeso u obesidad y uno o más factores de riesgo1
+Glicemia plasmática en ayunas (GPA): > 126 mg/dl o HbA1c > 6.5%
+Glicemia al azar en pacientes sintomáticos  :  > 200 mg/dl 
+2
+1
+Poliuria, polifagia, polidipsia y pérdida de peso.
+Personas asintomáticas requiere 
+de dos resultados de cualquiera 
+de los parámetros.2
+Tamizaje 
+y
+diagnóstico 
+HTA, dislipidemia, SOP, historia familiar, enf. cardiovascular, se
+Páginas por tema (número de página del PDF):
+  tabaco: [1]
+  presion: [1]
+  glucosa: [1]
+  peso: [1]
+  alimentacion: [1]
+  actividad: []
+
+===== directrices-evaluacion-manejo-riesgo-cv-oms.pdf =====
+Páginas: 120 | Casi sin texto: 3
+Sin marcadores. Primeras 12 páginas:
+--- pág. 1 ---
+Prevención de las
+enfermedades 
+cardiovasculares
+Directrices para la evaluación 
+y el manejo del riesgo 
+cardiovascular 
+Traducción al español de:
+Prevention of Cardiovascular Disease.
+Guidelines for assessment and management of cardiovascular risk.
+World Health Organization 2007
+
+--- pág. 2 ---
+Edición original en inglés:
+Prevention of Cardiovascular Disease.
+Guidelines for assessment and management of cardiovascular risk.
+Biblioteca Sede OPS–Catalogación en la fuente
+Organización Panamericana de la Salud
+Prevención de las enfermedades cardiovasculares. 
+Directrices para la evaluación y el manejo del riesgo cardiovascular.
+Washington, D.C.: OPS, © 2010
+Traducción: Servicios de traducción OPS–OMS
+Edición técnica: Branka Legetic, Pedro Ordúñez
+ISBN: 978–92–75–33086–9
+© Organización Panamericanal de la Salud 2010
+Las solicitudes de autorización para reproducir o traducir las publicaciones de la OPS 
+—ya sea para la venta o para la distribución sin ﬁnes comerciales— deben dirigirse a:
+Knowledge Management and Communication, a la dirección (fax: +202-974-3652; 
+e-mail: pubrights@paho.org).
+Las denominaciones empleadas en esta publicación y la forma en que aparecen presentados
+los datos que contiene no implican, por parte de la Organización Panamericana de la Salud,
+juicio alguno sobre la condición jurídica de países, territorios, ciudades o zonas, o de sus
+autoridades, ni respecto del trazado de sus fronteras o límites. 
+La mención de determinadas sociedades mercantiles o de nombres comerciales de ciertos
+productos no implica que la Organización Panamericana de la Salud los apruebe o
+recomiende con preferencia a otros análogos. Salvo error u omisión, las denominaciones de
+productos patentados llevan letra inicial mayúscula.
+La Organización Panamericana de la Salud ha ado
+--- pág. 3 ---
+Índice
+Abreviaturas y siglas usadas en este documento ……………………………………………v
+Resumen …………………………………………………………………………………1
+Introducción ………………………………………………………………………………2
+Antecedentes, alcance y ﬁnalidad de las directrices ……………………………………2
+Parte I El enfoque del riesgo total para la prevención de las enfermedades cardiovasculares ……7
+Justiﬁcación de la orientación hacia los grupos de alto riesgo ………………………8
+Estrategias complementarias para la prevención y el control 
+de las enfermedades cardiovasculares ……………………………………………11
+Umbral para realizar las intervenciones …………………………………………11
+Tablas de predicción del riesgo: virtudes y limitaciones …………………………13
+Tablas de predicción del riesgo cardiovascular de la OMS/ISH …………………17
+Evaluación clínica del riesgo cardiovascular ………………………………………19
+Anamnesis ………………………………………………………………………20
+Exploración física…………………………………………………………………20
+Cuándo deben tomarse decisiones terapéuticas sin usar los diagramas 
+de predicción del riesgo …………………………………………………………21
+Aplicación de los diagramas de predicción del riesgo de la OMS/ISH ……………22
+Metas de la aplicación de las recomendaciones en materia de prevención …………23
+Parte II Recomendaciones para la prevención de las enfermedades cardiovasculares ………25
+Cuadro 5. Niveles de comprobación cientíﬁca y grados de las recomendaciones ……26
+Grados de las recomendaciones …………………………………………………27
+Parte IIIBase de las recomendaciones (los mejores datos probatorios disponibles) ……………33
+1. Modiﬁcación del comportamiento……………………………………………34
+1.
+--- pág. 4 ---
+iv  Prevención de las enfermedades cardiovasculares
+6.   Costo–efectividad, factibilidad e implicaciones en materia de recursos 
+del tratamiento antihipertensivo y con estatinas ………………………………65
+7.   Control de la glucemia ………………………………………………………66
+8.   Tratamiento con ácido acetilsalicílico …………………………………………68
+Riesgos ………………………………………………………………………69
+Balance de riesgos y beneﬁcios ………………………………………………70
+9.   Combinaciones de dosis ﬁjas …………………………………………………70
+10. Tratamiento hormonal ………………………………………………………72
+Referencias ………………………………………………………………………………73
+ANEXO 1. Estados Miembros de la OMS por subregión, clasiﬁcados según el estrato de 
+mortalidad (basado en el Informe sobre la salud en el mundo 2002) …………95
+ANEXO 2. Proporción de la población en cada categoría de riesgo, por subregión de la OMS …97
+ANEXO 3. Ejemplo de tabla de predicción del riesgo de la OMS/ISH, para su uso  
+cuando sea posible medir la concentración de colesterol………………………101
+ANEXO 4. Ejemplo de tabla de predicción del riesgo de la OMS/ISH,  
+para su uso cuando no sea posible medir la concentración de colesterol ………103
+ANEXO 5. Métodos de elaboración de los diagramas de predicción del riesgo de la OMS/ISH …105
+ANEXO 6. Comité de Formulación de Directrices ………………………………………107
+ANEXO 7. Revisores ……………………………………………………………………109
+
+--- pág. 5 ---
+Abreviaturas y siglas usadas 
+en este documento
+ALERT Evaluación del Lescol en el trasplante renal
+ALLHAT Ensayo del tratamiento antihipertensivo e hipolipidemiante 
+para prevenir el infarto de miocardio
+ARIC Riesgo de ateroesclerosis en las comunidades
+ASCOT Ensayo anglo escandinavo de desenlaces cardiacos
+AVAD años de vida ajustados en función de la discapacidad
+BRA bloqueador del receptor de la angiotensina
+CARDS Estudio de colaboración de la atorvastatina en la diabetes
+CARE Colesterol y episodios recidivantes (estudio)
+C-HDL colesterol transportado por las lipoproteínas de alta densidad
+CT colesterol total
+DASH Estrategias alimentarias para detener la hipertensión
+DCCT Ensayo sobre el control y las complicaciones de la diabetes
+ECA enzima convertidora de la angiotensina
+ECG electrocardiograma
+ECV enfermedades cardiovasculares
+FIELD Intervención con fenoﬁbrato y disminución de episodios en la diabetes (estudio)
+GFD Grupo de Formulación de Directrices
+GRADE Grados de recomendación, valoración, desarrollo y evaluación
+HDL lipoproteínas de alta densidad
+HOT Tratamiento óptimo de la hipertensión [ensayo]
+HPS Estudio de protección del corazón
+IC intervalo de conﬁanza
+IMC índice de masa corporal
+ISH Sociedad Internacional para la Hipertensión
+LDL lipoproteínas de baja densidad
+LLT Ensayo de reducción de lípidos
+OMS Organización Mundial de la Salud
+PROSPER Estudio prospectivo de la pravastatina en ancianos en riesgo
+RR riesgo relativo
+SCORE Evaluación sistemática del riesgo coro
+--- pág. 6 ---
+vi Prevención de las enfermedades cardiovasculares
+
+--- pág. 7 ---
+Resumen ejecutivo   1
+a World Health Organization. Prevention of recurrent heart attacks and strokes in low and middle income populations. Evidence-based recommendations 
+for policy makers and health professionals. Ginebra, 2003 (http://www.who.int/bookorders).
+bEn la versión de bolsillo de estas directrices se presentan diagramas de predicción del riesgo correspondientes a cada subregión (y país) de la OMS. 
+Resumen ejecutivo
+Las enfermedades cardiovasculares son la principal causa de discapacidad y de muerte
+prematura en todo el mundo, y contribuyen sustancialmente al aumento de los costos
+de la atención de salud. La lesión anatomopatológica fundamental es la aterosclerosis,
+que se presenta con el transcurso de los años y suele estar avanzada cuando aparecen los
+síntomas, en general en la madurez. A menudo se producen repentinamente episodios
+coronarios y cerebrovasculares agudos, y con frecuencia son mortales antes de que
+pueda prestarse atención médica. Se ha demostrado que la modiﬁcación de los factores
+de riesgo reduce la mortalidad y la morbilidad en personas con enfermedades
+cardiovasculares, diagnosticadas o no. 
+En esta publicación se formulan directrices sobre la reducción de la discapacidad 
+y las muertes prematuras por cardiopatía coronaria, enfermedades cerebrovasculares 
+y vasculopatías periféricas en personas en alto riesgo que todavía no han sufrido un
+episodio cardiovascular. Las personas con enfermedades cardiovasculares establecidas
+tienen un riesgo muy el
+--- pág. 8 ---
+2 Prevención de las enfermedades cardiovasculares
+Introducción
+Antecedentes, alcance y finalidad de las directrices
+De las 58 millones de muertes por todas las causas que se estima tuvieron lugar a escala
+mundial en el 2005, las enfermedades cardiovasculares (ECV) representaban el 30%. Esta
+proporción es igual a la correspondiente a la combinación de enfermedades infecciosas,
+carencias nutricionales y afecciones maternas y perinatales (1). Es importante señalar que una
+proporción sustancial de estas muertes (46%) se registraron en personas menores de 70 años
+en el período más productivo de la vida; es más, el 79% de la carga de morbilidad atribuida a
+las enfermedades cardiovasculares ocurre en este grupo de edad (2). 
+Entre el 2006 y el 2015, se prevé que las muertes debidas a enfermedades no transmisibles 
+(la mitad de las cuales corresponderán a las enfermedades cardiovasculares) aumentarán un
+17%, mientras que se calcula que las defunciones por enfermedades infecciosas, carencias
+nutricionales y afecciones maternas y perinatales combinadas disminuirán un 3% (1). Casi 
+la mitad de la carga de morbilidad en los países de ingresos bajos y medianos se debe ya a las
+enfermedades no transmisibles (3). 
+Una proporción signiﬁcativa de esta morbilidad y mortalidad podría prevenirse mediante
+estrategias poblacionales y haciendo que las intervenciones costo–efectivas sean accesibles y
+asequibles, tanto para las personas que ya las sufren como para quienes tienen un riesgo
+elevado de 
+--- pág. 9 ---
+dependerá de la eﬁcacia real que pueda lograrse, así como de su costo–efectividad  y la
+disponibilidad de recursos (1-4). 
+Aunque la enfermedad cardiovascular ya supone una carga económica considerable para 
+los países de ingresos bajos y medianos (9), los recursos disponibles para su manejo en 
+estos países son limitados, debido a que existen prioridades de salud en competencia. 
+No obstante, es esencial reconocer que ya está en marcha la transición hacia menores 
+niveles de enfermedades infecciosas y hacia niveles más altos de enfermedades no
+transmisibles. Si no se lograra actuar ahora, se producirá un gran aumento de enfermedades
+cardiovasculares prevenibles, lo cual constituirá una importante presión para las economías
+nacionales (10-12). En este contexto, es imperativo orientar los recursos limitados hacia
+quienes tienen mayor probabilidad de beneﬁciarse de ellos. Por lo tanto, según se prevé en la
+Estrategia mundial para la prevención y el control de las enfermedades no transmisibles (6),
+una de las tareas principales de la OMS y sus Estados Miembros es establecer a mayor escala
+abordajes costo–efectivos e integrados para la prevención de las enfermedades cardiovasculares. 
+CUADRO 1. Efecto de tres estrategias preventivas sobre las muertes por cardiopatía coronaria a
+lo largo de 10 años en canadienses de 20 a 74 años*
+a Suponiendo una eﬁcacia real en la comunidad del 100% para el factor de riesgo único y las estrategias de riesgo inicial alto, y una reducción del 2% en
+--- pág. 10 ---
+Interpretación e implicaciones de las 
+recomendaciones (13, 14)
+Las recomendaciones que aquí se exponen brindan orientación sobre la atención apropiada.
+En la medida de lo posible, se basan en datos probatorios claros que permiten un
+conocimiento sólido de las ventajas, la tolerabilidad, los inconvenientes y los costos de
+modelos de atención alternativos. Asimismo, son viables en diferentes entornos de atención
+de salud. 
+Las recomendaciones pueden deﬁnirse como enérgicas cuando es seguro que su aplicación
+hará más bien que mal o que los beneﬁcios netos equivaldrán a los costos. En esta guía, 
+tales recomendaciones incluyen los términos “se recomienda” o “debe”. Las recomendaciones
+enérgicas se aplican a la mayor parte de los pacientes en la mayoría de las circunstancias y
+pueden adoptarse como política en la mayoría de las situaciones. 
+Las recomendaciones pueden deﬁnirse como débiles cuando no es seguro que su aplicación
+vaya a hacer más bien que mal o cuando no es seguro que los beneﬁcios netos equivaldrán 
+a los costos. En esta guía, tales recomendaciones incluyen los términos “se sugiere” o
+“probablemente se debe”. Al aplicar las recomendaciones débiles, los médicos deben tener 
+en cuenta las circunstancias, las preferencias y los valores de cada paciente. La formulación 
+de políticas relacionadas con las recomendaciones débiles requiere un debate sustancial y la
+participación de una serie de interesados directos. 
+4 Prevención de las enfermedades cardiovasculares
+
+--- pág. 11 ---
+Formulación de las directrices
+Esta guía se basó en el enfoque de la consideración del riesgo total para la prevención de las
+enfermedades cardiovasculares, elaborado en el Informe sobre la salud en el mundo 2002 (2).
+La elaboración de los diagramas de predicción del riesgo comenzó en el 2003; en el 2004, se
+realizaron los preparativos para la confección de esta guía usando una metodología basada en
+pruebas cientíﬁcas. 
+Los datos relacionados con la prevención primaria de las enfermedades cardiovasculares 
+que se han publicado se recopilaron de directrices existentes, y mediante búsquedas en la
+Biblioteca Cochrane, Embase Medline, el registro de ensayos de la International Society 
+for Hypertension (ISH) y los exámenes de la eﬁcacia clínica del British Medical Journal.
+También se incluyeron artículos recientes conocidos por los miembros del Grupo de
+Formulación de Directrices (GFD) (véase el anexo 6), pero que todavía no se encontraban 
+en una base o en un registro de datos. 
+Todas las referencias directamente relacionadas con los temas clave tratados en la guía se
+evaluaron aún más en lo referente a la calidad. Para ello se usó una lista de veriﬁcación de la
+metodología de la Scottish Intercollegiate Guideline Network (SIGN) (13). Se elaboraron
+exámenes fundamentados en datos probatorios, basados en los datos de publicaciones de
+buena calidad, y se enviaron al Grupo de Formulación de Directrices (GFD) para que 
+hiciera sus aportes. Volvieron a comentarse en consulta con el G
+--- pág. 12 ---
+6 Prevención de las enfermedades cardiovasculares
+
+Páginas por tema (número de página del PDF):
+  tabaco: [3, 8, 14, 15, 26, 28, 29, 34, 40, 41, 42, 43, 84, 85, 86]
+  presion: [25, 26, 27, 36, 45, 46, 51, 56, 57, 83, 84, 88, 90, 92, 93]
+  glucosa: [5, 24, 26, 29, 51, 65, 68, 73, 81, 82, 83, 84, 89, 96, 97]
+  peso: [14, 22, 24, 25, 29, 35, 40, 51, 52, 56, 73, 81, 83, 89, 90]
+  alimentacion: [35, 37, 40, 43, 44, 45, 47, 51, 52, 77, 84, 86, 87, 88, 90]
+  actividad: [3, 8, 14, 15, 24, 26, 35, 40, 41, 49, 50, 51, 52, 88, 89]
