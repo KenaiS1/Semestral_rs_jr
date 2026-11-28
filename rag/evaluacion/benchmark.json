@@ -1,0 +1,12 @@
+[
+  {"pregunta":"¿Qué beneficios tiene dejar de fumar?","secciones_relevantes":["tabaco"]},
+  {"pregunta":"¿Cómo afecta el tabaquismo pasivo al riesgo cardiovascular?","secciones_relevantes":["tabaco"]},
+  {"pregunta":"¿Qué recomendaciones de alimentación ayudan a prevenir enfermedades cardiovasculares?","secciones_relevantes":["alimentacion"]},
+  {"pregunta":"¿Qué relación hay entre el consumo de sal y la presión arterial?","secciones_relevantes":["alimentacion","presion"]},
+  {"pregunta":"¿Cuánta actividad física recomienda la guía?","secciones_relevantes":["actividad"]},
+  {"pregunta":"¿Cómo influye el peso corporal en el riesgo cardiovascular?","secciones_relevantes":["peso"]},
+  {"pregunta":"¿Qué medidas propone la guía para bajar la presión arterial?","secciones_relevantes":["presion"]},
+  {"pregunta":"¿Qué objetivo de presión arterial se menciona para pacientes de alto riesgo?","secciones_relevantes":["presion"]},
+  {"pregunta":"¿Cómo se relaciona la diabetes con las enfermedades cardiovasculares?","secciones_relevantes":["glucosa"]},
+  {"pregunta":"¿Qué recomienda el corpus sobre el control de la glucemia?","secciones_relevantes":["glucosa"]}
+]

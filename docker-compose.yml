@@ -6,8 +6,11 @@ services:
     environment:
       API_KEY: ${API_KEY:?Define API_KEY en .env}
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
-      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.8-flash}
+      GEMINI_TIMEOUT_SECONDS: ${GEMINI_TIMEOUT_SECONDS:-120}
       CORS_ORIGINS: http://localhost:${INTERFAZ_PORT:-8080}
+      ORCHESTRATION_WEBHOOK_URL: ${ORCHESTRATION_WEBHOOK_URL:-}
+      ORCHESTRATION_WEBHOOK_SECRET: ${ORCHESTRATION_WEBHOOK_SECRET:-}
     ports:
       - "${API_PORT:-8000}:8000"
     restart: unless-stopped
@@ -22,3 +25,7 @@ services:
     depends_on:
       - api
     restart: unless-stopped
+
+
+
+

@@ -1,33 +1,36 @@
 # Proyecto de riesgo cardiovascular
 
-Monorepositorio con la API FastAPI en la raíz, el motor y los recursos RAG en `rag/`, y la interfaz web en `interfaz/`.
+Monorepositorio con la API FastAPI en la raíz, el motor RAG en `rag/`, la interfaz web en `interfaz/` y la integración de eventos en `orchestration/`.
 
 ## Estructura
 
 ```text
 .
 ├── api.py                 # API REST (FastAPI)
+├── dashboard.py           # Métricas y benchmark del dashboard
 ├── modelo_acv.pkl         # Pipeline de predicción
-├── metricas_modelo.json   # Umbrales y metadatos del modelo
-├── rag/                   # Recuperación, generación, corpus e índice Chroma
-├── interfaz/              # Sitio estático servido por Nginx
+├── metricas_modelo.json   # Métricas del modelo de ACV
+├── rag/                   # Recuperación, corpus e índice Chroma
+├── interfaz/              # Sitio servido por Nginx
+├── orchestration/         # Eventos, contratos y guía n8n
 ├── api/                   # Entrenamiento del modelo
 ├── Dockerfile
 └── docker-compose.yml
 ```
 
-## Ejecutar con Docker Compose
+## Ejecutar
 
-1. Copia `.env.example` a `.env` y configura `API_KEY` y `GEMINI_API_KEY`.
-2. Ejecuta `docker compose up --build`.
-3. Abre la interfaz en `http://localhost:8080` y la documentación en `http://localhost:8000/docs`.
+1. Copia `.env.example` a `.env` y configura claves propias para `API_KEY` y `GEMINI_API_KEY`.
+2. Ejecuta `docker compose up -d --build`.
+3. Abre `http://localhost:8080`, introduce la `API_KEY` y usa el chat RAG. En **Dashboard**, pulsa **Actualizar** y luego **Ejecutar benchmark**.
+4. La documentación OpenAPI está en `http://localhost:8000/docs`.
 
-La API valida `X-API-Key` en las rutas `/api/v1`. El índice RAG ya generado se incluye dentro de `rag/chroma_db`; para volver a generarlo ejecuta `python rag/ingest.py` en un entorno con las dependencias instaladas.
+El dashboard muestra conteos del corpus y dataset, métricas persistidas del modelo, latencia y conformidad del contrato de consulta desde el último arranque de la API. El benchmark mide Hit@3 y recall sobre secciones relevantes anotadas, además de casos básicos de guardrails. Es una evaluación pequeña por sección temática, no un juicio exhaustivo de relevancia por chunk.
 
-## Ejecutar la API localmente
+## Orquestación opcional con n8n
 
-Instala `requirements.txt`, define `API_KEY` y `GEMINI_API_KEY`, y ejecuta:
+Define `ORCHESTRATION_WEBHOOK_URL` y `ORCHESTRATION_WEBHOOK_SECRET` en `.env`; sigue la guía de `orchestration/README.md`. Usa una Test URL mientras el Webhook esté escuchando pruebas, o la Production URL con el workflow activo.
 
-```bash
-uvicorn api:app --reload
-```
+## Notas de persistencia y evaluación
+
+El índice Chroma se incluye en `rag/chroma_db` y se carga sin reindexar al recibir consultas. Para reconstruirlo ejecuta `python rag/ingest.py`. La latencia del dashboard se reinicia al recrear el contenedor; el benchmark puede volver a ejecutarse desde la interfaz.

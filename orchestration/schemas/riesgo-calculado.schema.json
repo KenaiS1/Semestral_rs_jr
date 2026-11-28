@@ -1,0 +1,12 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Estimación académica calculada",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["prioridad", "probabilidad", "modelo"],
+  "properties": {
+    "prioridad": {"type": "string", "enum": ["baja", "media", "alta"]},
+    "probabilidad": {"type": "number", "minimum": 0, "maximum": 1},
+    "modelo": {"type": "string"}
+  }
+}

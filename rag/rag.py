@@ -15,7 +15,8 @@ AQUI = Path(__file__).resolve().parent
 DIR_CHROMA = AQUI / "chroma_db"
 COLECCION = "guias_riesgo_cv"                  # igual que en ingest.py
 MODELO_EMBEDDINGS = "intfloat/multilingual-e5-small"  # igual que en ingest.py
-MODELO_LLM = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
+MODELO_LLM = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+GEMINI_TIMEOUT_SECONDS = int(os.getenv("GEMINI_TIMEOUT_SECONDS", "120"))
 TOP_K = 5
 # Distancia coseno máxima. Valor PROVISIONAL: calibrar con preguntas de prueba.
 UMBRAL_DISTANCIA = float(os.getenv("UMBRAL_DISTANCIA", "0.22"))
@@ -89,7 +90,7 @@ def llamar_llm(pregunta, fragmentos):
         data=json.dumps(cuerpo).encode("utf-8"),
         headers={"Content-Type": "application/json", "x-goog-api-key": clave})
     try:
-        with urllib.request.urlopen(peticion, timeout=60) as resp:
+        with urllib.request.urlopen(peticion, timeout=GEMINI_TIMEOUT_SECONDS) as resp:
             datos = json.load(resp)
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"Gemini devolvió {e.code}: {e.read().decode(errors='replace')[:600]}")
@@ -183,3 +184,4 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     consulta = " ".join(sys.argv[1:]) or input("Pregunta: ")
     print(json.dumps(responder(consulta), ensure_ascii=False, indent=2))
+
