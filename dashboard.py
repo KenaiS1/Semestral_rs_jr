@@ -1,5 +1,6 @@
 """Datos y métricas en memoria para el dashboard HEARTWISE."""
 import json
+import os
 import threading
 from datetime import datetime, timezone
 from pathlib import Path
@@ -90,7 +91,8 @@ def obtener_metricas():
     return {
         "corpus": {"documentos": len(pdfs), "archivos": [p.name for p in pdfs],
                    "chunks": sum(chunks_por_seccion.values()), "tamano_chunk_caracteres": 900,
-                   "solape_caracteres": 150, "chunks_por_seccion": chunks_por_seccion},
+                   "solape_caracteres": 150, "chunks_por_seccion": chunks_por_seccion,
+                   "modo_recuperacion": os.getenv("RAG_RETRIEVAL_MODE", "hybrid")},
         "dataset": dataset,
         "modelo": modelo,
         "runtime": runtime,

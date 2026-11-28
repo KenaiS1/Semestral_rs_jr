@@ -1,2 +1,26 @@
 .dashboard-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}.dashboard-status{color:#9bb1be;font-size:10px}.dashboard-action{border:1px solid rgba(153,190,210,.2);border-radius:9px;padding:8px 11px;background:rgba(16,39,55,.8);color:#c7dce8;font:inherit;font-size:10px}.dashboard-action:hover{border-color:rgba(103,183,241,.5);color:#effaff}.dashboard-action:disabled{opacity:.55;cursor:wait}.dashboard-action.primary{background:linear-gradient(135deg,#49a9eb,#287ec0);color:#061522;border:0;font-weight:700}.dashboard-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}.dashboard-stat{padding:11px;border:1px solid rgba(153,190,210,.1);border-radius:10px;background:rgba(5,17,27,.24)}.dashboard-stat span{display:block;color:#8299a8;font-size:9px}.dashboard-stat strong{display:block;margin-top:5px;color:#dceaf0;font-size:14px;font-weight:620;overflow-wrap:anywhere}.dashboard-subtitle{margin:13px 0 7px;color:#b8cbd5;font-size:10px;font-weight:650}.corpus-files{margin:13px 0 0;padding-left:17px;color:#879ca8;font-size:9px;line-height:1.8;overflow-wrap:anywhere}.dashboard-full-width{grid-column:1/-1}.dashboard-note{display:flex;align-items:flex-start;gap:8px;margin:11px 0;color:#82959f;font-size:9px;line-height:1.55}.dashboard-view .table-wrap{overflow:auto}.dashboard-view table{min-width:700px}.dashboard-view td{vertical-align:top}.dashboard-view .topic-chips{margin-top:0}
 @media(max-width:620px){.dashboard-actions{justify-content:flex-start}.dashboard-status{width:100%}.dashboard-stats{gap:6px}.dashboard-stat{padding:9px}.dashboard-view table{min-width:620px}}
+
+/* Risk estimator view */
+.risk-view{display:none;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;width:min(100%,980px);margin:0 auto;padding:24px 0 34px}
+body.risk-mode .home-view,body.risk-mode .chat-view,body.risk-mode .dashboard-view{display:none}
+body.risk-mode .risk-view{display:flex;flex-direction:column;gap:18px}
+.risk-heading h1{margin:11px 0 5px;color:#eff7fa;font-size:clamp(26px,3vw,35px);font-weight:580;letter-spacing:-.035em}
+.risk-heading p{margin:0;color:#8fa3b1;font-size:12px;line-height:1.7}
+.risk-panel,.risk-result{border:1px solid rgba(153,190,210,.13);border-radius:14px;background:linear-gradient(145deg,rgba(18,34,45,.82),rgba(10,25,35,.8));padding:20px;box-shadow:0 12px 35px rgba(0,0,0,.1)}
+.risk-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.risk-form-grid label{display:flex;flex-direction:column;gap:7px;color:#bfd0df;font-size:11px}
+.risk-form-grid input,.risk-form-grid select{width:100%;border:1px solid rgba(145,184,205,.2);border-radius:9px;background:rgba(3,14,23,.55);padding:11px 12px;color:#eef8ff;font:inherit;font-size:12px;outline:none}
+.risk-form-grid input:focus,.risk-form-grid select:focus{border-color:#67d5cf;box-shadow:0 0 0 3px rgba(103,213,207,.1)}
+.risk-form-grid select option{background:#10222e;color:#eef8ff}
+.risk-form-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px;padding-top:15px;border-top:1px solid rgba(153,190,210,.1)}
+.risk-form-actions p{margin:0;color:#92a8b5;font-size:10px;line-height:1.6}
+.risk-form-actions button:disabled{opacity:.55;cursor:wait}
+.risk-result[hidden]{display:none}
+.risk-result h2{margin:0 0 12px;color:#eaf5ff;font-size:16px}
+.risk-result-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.risk-result-item{padding:12px;border:1px solid rgba(153,190,210,.1);border-radius:10px;background:rgba(5,17,27,.24)}
+.risk-result-item span{display:block;color:#8299a8;font-size:9px}
+.risk-result-item strong{display:block;margin-top:6px;color:#dceaf0;font-size:14px;overflow-wrap:anywhere}
+.risk-result-note{margin:13px 0 0;color:#d6bb90;font-size:10px;line-height:1.6}
+@media(max-width:620px){.risk-view{padding-top:17px}.risk-panel,.risk-result{padding:14px}.risk-form-grid{grid-template-columns:1fr;gap:11px}.risk-form-actions{align-items:flex-start;flex-direction:column}.risk-result-grid{grid-template-columns:1fr}}

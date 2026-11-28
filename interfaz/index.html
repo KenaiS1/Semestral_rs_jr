@@ -198,7 +198,8 @@
     <aside>
       <div class="brand"><div class="brand-name">HEARTWISE<span>ASISTENTE CARDIOVASCULAR</span></div></div>
       <button class="new-chat-btn" id="newChatBtn" type="button"><span>＋</span>Nueva consulta</button>
-      <div class="sidebar-scroll"><div class="nav-label">Espacio de trabajo</div><button class="nav-item active" id="consultNav" type="button"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21V5.5ZM4 17a2.5 2.5 0 0 1 2.5-2.5H20" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Consulta</button><button class="nav-item" id="dashboardNav" type="button"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="11" width="7" height="10" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="14" width="8" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/></svg>Dashboard</button><div class="history-heading"><span>Conversaciones</span><span id="threadCount">0</span></div><div id="threadList" class="thread-list"></div></div>
+      <div class="sidebar-scroll"><div class="nav-label">Espacio de trabajo</div><button class="nav-item active" id="consultNav" type="button"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21V5.5ZM4 17a2.5 2.5 0 0 1 2.5-2.5H20" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Consulta</button><button class="nav-item" id="riskNav" type="button"><span aria-hidden="true">♡</span>Calcular riesgo</button>
+      <button class="nav-item" id="dashboardNav" type="button"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="11" width="7" height="10" rx="1.5" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="14" width="8" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/></svg>Dashboard</button><div class="history-heading"><span>Conversaciones</span><span id="threadCount">0</span></div><div id="threadList" class="thread-list"></div></div>
       <div class="aside-bottom"><div class="bottom-tools"><button class="nav-item" id="sourcesNav" type="button"><svg viewBox="0 0 24 24" fill="none"><path d="M7 3.8h7l4 4V20a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2V5.8a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.5"/><path d="M14 4v4h4M8 13h7M8 16.5h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Fuentes del corpus</button><button class="nav-item" id="aboutNav" type="button"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12 11v5M12 8h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Acerca del asistente</button><button class="nav-item" id="clearApiKey" type="button">Olvidar clave API</button></div><div class="corpus-box"><div class="corpus-top"><span class="pulse"></span>Fuentes HEARTWISE</div><p>Consulta las respuestas con citas y páginas del corpus del proyecto.</p><span class="demo-tag">API conectada</span></div></div>
     </aside>
     <main>
@@ -214,6 +215,27 @@
         <section id="chatView" class="chat-view" aria-label="Conversación">
           <div id="chatScroll" class="chat-scroll"><div id="messages" class="messages"></div></div>
           <div class="composer-dock"><div class="chat-composer"><textarea id="chatQuestion" placeholder="Escribe un mensaje…" aria-label="Continúa la conversación"></textarea><div class="composer-footer"><span>Consulta el corpus con citas verificables</span><button id="chatAskBtn" class="send-btn" type="button" aria-label="Enviar mensaje"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Enviar</button></div></div></div>
+        </section>
+        <section id="riskView" class="risk-view" aria-labelledby="riskTitle">
+          <div class="risk-heading">
+            <div><span class="dashboard-kicker"><span class="spark">✳</span>HEARTWISE / MODELO ACV</span><h1 id="riskTitle">Calcular estimación de riesgo</h1><p>Completa las variables del modelo. Las categorías se cargan desde la API para usar los valores permitidos.</p></div>
+          </div>
+          <form id="riskForm" class="risk-panel">
+            <div class="risk-form-grid">
+              <label>Edad<input name="age" type="number" min="0" max="120" step="1" required placeholder="Ej. 58"></label>
+              <label>Glucosa promedio<input name="avg_glucose_level" type="number" min="0.1" max="600" step="0.1" required placeholder="Ej. 110"></label>
+              <label>Índice de masa corporal<input name="bmi" type="number" min="0.1" max="120" step="0.1" placeholder="Opcional"></label>
+              <label>Hipertensión<select name="hypertension" required><option value="">Selecciona…</option><option value="0">No</option><option value="1">Sí</option></select></label>
+              <label>Enfermedad cardíaca<select name="heart_disease" required><option value="">Selecciona…</option><option value="0">No</option><option value="1">Sí</option></select></label>
+              <label>Género<select name="gender" data-risk-category required><option value="">Cargando categorías…</option></select></label>
+              <label>Estado civil<select name="ever_married" data-risk-category required><option value="">Cargando categorías…</option></select></label>
+              <label>Tipo de trabajo<select name="work_type" data-risk-category required><option value="">Cargando categorías…</option></select></label>
+              <label>Residencia<select name="Residence_type" data-risk-category required><option value="">Cargando categorías…</option></select></label>
+              <label>Estado de tabaquismo<select name="smoking_status" data-risk-category required><option value="">Cargando categorías…</option></select></label>
+            </div>
+            <div class="risk-form-actions"><p id="riskFormStatus" role="status">La estimación es académica y no constituye diagnóstico.</p><button id="riskSubmitBtn" class="dashboard-action primary" type="submit">Calcular</button></div>
+          </form>
+          <article id="riskResult" class="risk-result" aria-live="polite" hidden></article>
         </section>
         <section id="dashboardView" class="dashboard-view" aria-labelledby="dashboardTitle">
   <div class="dashboard-heading">

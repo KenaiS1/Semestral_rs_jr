@@ -48,7 +48,8 @@ class Cita(BaseModel):
 
 class Recuperado(BaseModel):
     chunk_id: str
-    distancia: float
+    distancia: Optional[float] = None
+    score_rrf: Optional[float] = None
 
 
 class ConsultaSalida(BaseModel):
@@ -162,7 +163,7 @@ def riesgo(paciente: PacienteEntrada, background_tasks: BackgroundTasks):
     else:
         prioridad = "baja"
     salida = {"probabilidad": round(prob, 4), "prioridad": prioridad, "modelo": m["modelo"],
-            "aviso": "EstimaciÃ³n acadÃ©mica. No es un diagnÃ³stico."}
+            "aviso": "EstimaciÃ³n acadÃ©mica. No es un diagnÃ³stico."}
     background_tasks.add_task(publicar_evento, 'riesgo.calculado',
                           {'probabilidad': salida['probabilidad'], 'prioridad': prioridad,
                            'modelo': m['modelo']})

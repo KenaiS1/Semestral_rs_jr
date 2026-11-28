@@ -6,6 +6,9 @@ let activeId = null;
 let pending = false;
 let apiKey = ""; // Solo memoria de esta pestaña; nunca se persiste.
 let dashboardLoading = false;
+let riskCategoriesLoaded = false;
+let riskCategoriesLoading = false;
+let riskSubmitting = false;
 
 function notify(message) {
   toast.textContent = message;
@@ -140,32 +143,44 @@ function renderConversation(showPending = false) {
 function openThread(id) {
   if (!threads.some((thread) => thread.id === id)) return;
   activeId = id;
-  document.body.classList.remove("history-open", "dashboard-mode");
+  document.body.classList.remove("history-open", "dashboard-mode", "risk-mode");
   document.body.classList.add("chat-mode");
   $("#consultNav").classList.add("active");
   $("#dashboardNav").classList.remove("active");
+  $("#riskNav").classList.remove("active");
   renderConversation();
 }
 function startNewChat() {
   activeId = null;
   pending = false;
-  document.body.classList.remove("history-open", "chat-mode", "dashboard-mode");
+  document.body.classList.remove("history-open", "chat-mode", "dashboard-mode", "risk-mode");
   $("#pageTitle").textContent = "Asistente cardiovascular";
   $("#consultNav").classList.add("active");
   $("#dashboardNav").classList.remove("active");
+  $("#riskNav").classList.remove("active");
   $("#question").value = "";
   renderThreadList();
   requestAnimationFrame(() => $("#question").focus());
 }
 function showDashboard() {
-  document.body.classList.remove("history-open", "chat-mode");
+  document.body.classList.remove("history-open", "chat-mode", "risk-mode");
   document.body.classList.add("dashboard-mode");
   $("#pageTitle").textContent = "Dashboard";
   $("#dashboardNav").classList.add("active");
   $("#consultNav").classList.remove("active");
+  $("#riskNav").classList.remove("active");
   void cargarDashboard();
 }
 
+function showRisk() {
+  document.body.classList.remove("history-open", "chat-mode", "dashboard-mode");
+  document.body.classList.add("risk-mode");
+  $("#pageTitle").textContent = "Calcular riesgo";
+  $("#riskNav").classList.add("active");
+  $("#consultNav").classList.remove("active");
+  $("#dashboardNav").classList.remove("active");
+  void cargarCategoriasRiesgo();
+}
 function askForApiKey() {
   if (apiKey) return Promise.resolve(apiKey);
   const modal = $("#apiKeyModal");
@@ -238,6 +253,106 @@ async function submitQuestion(input) {
   }
 }
 
+const RISK_CATEGORIAS = ["gender", "ever_married", "work_type", "Residence_type", "smoking_status"];
+
+function poblarCategoriasRiesgo(categorias) {
+  for (const nombre of RISK_CATEGORIAS) {
+    const select = document.querySelector('[name="' + nombre + '"]');
+    if (!select) continue;
+    const opciones = categorias[nombre] || [];
+    select.replaceChildren(new Option("Selecciona…", ""));
+    for (const valor of opciones) select.add(new Option(valor, valor));
+    select.disabled = opciones.length === 0;
+  }
+  riskCategoriesLoaded = true;
+}
+
+async function cargarCategoriasRiesgo() {
+  if (riskCategoriesLoaded || riskCategoriesLoading) return;
+  riskCategoriesLoading = true;
+  setDashboardText("#riskFormStatus", "Cargando categorías permitidas…");
+  try {
+    const key = await askForApiKey();
+    if (!key) {
+      setDashboardText("#riskFormStatus", "Conecta la API para cargar las categorías.");
+      return;
+    }
+    const response = await fetch("/api/v1/categorias", { headers: { "X-API-Key": key } });
+    if (response.status === 401) apiKey = "";
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.detail || "La API no pudo cargar las categorías.");
+    poblarCategoriasRiesgo(data);
+    setDashboardText("#riskFormStatus", "Categorías cargadas. Estimación académica; no constituye diagnóstico.");
+  } catch (error) {
+    setDashboardText("#riskFormStatus", error.message || "No se pudieron cargar las categorías.");
+  } finally {
+    riskCategoriesLoading = false;
+  }
+}
+
+function mostrarResultadoRiesgo(data) {
+  const result = $("#riskResult");
+  result.replaceChildren();
+  result.hidden = false;
+  result.append(makeElement("h2", "", "Estimación calculada"));
+  const grid = makeElement("div", "risk-result-grid");
+  const probability = Number(data.probabilidad);
+  const items = [
+    ["Prioridad", data.prioridad ?? "—"],
+    ["Probabilidad estimada", Number.isFinite(probability) ? (probability * 100).toFixed(2) + "%" : "—"],
+    ["Modelo", data.modelo ?? "—"],
+  ];
+  for (const [label, value] of items) {
+    const item = makeElement("div", "risk-result-item");
+    item.append(makeElement("span", "", label), makeElement("strong", "", String(value)));
+    grid.append(item);
+  }
+  result.append(grid, makeElement("p", "risk-result-note", data.aviso || "Estimación académica; no es un diagnóstico."));
+}
+
+async function enviarRiesgo(event) {
+  event.preventDefault();
+  if (riskSubmitting) return;
+  const form = $("#riskForm");
+  if (!form.reportValidity()) return;
+  const key = await askForApiKey();
+  if (!key) return;
+  const formData = new FormData(form);
+  const bmiValue = String(formData.get("bmi") || "").trim();
+  const payload = {
+    age: Number(formData.get("age")),
+    avg_glucose_level: Number(formData.get("avg_glucose_level")),
+    bmi: bmiValue ? Number(bmiValue) : null,
+    hypertension: Number(formData.get("hypertension")),
+    heart_disease: Number(formData.get("heart_disease")),
+    gender: String(formData.get("gender")),
+    ever_married: String(formData.get("ever_married")),
+    work_type: String(formData.get("work_type")),
+    Residence_type: String(formData.get("Residence_type")),
+    smoking_status: String(formData.get("smoking_status")),
+  };
+  riskSubmitting = true;
+  $("#riskSubmitBtn").disabled = true;
+  $("#riskResult").hidden = true;
+  setDashboardText("#riskFormStatus", "Calculando estimación…");
+  try {
+    const response = await fetch("/api/v1/riesgo", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-API-Key": key },
+      body: JSON.stringify(payload),
+    });
+    if (response.status === 401) apiKey = "";
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.detail || "No se pudo calcular la estimación.");
+    mostrarResultadoRiesgo(data);
+    setDashboardText("#riskFormStatus", "Cálculo completado.");
+  } catch (error) {
+    setDashboardText("#riskFormStatus", error.message || "No se pudo calcular el riesgo.");
+  } finally {
+    riskSubmitting = false;
+    $("#riskSubmitBtn").disabled = false;
+  }
+}
 function setDashboardText(selector, value) {
   const element = $(selector);
   if (element) element.textContent = value;
@@ -290,7 +405,8 @@ function renderDashboardMetrics(data) {
     setDashboardText("#retrievalKpiValue", "Sin ejecutar");
     setDashboardText("#guardrailKpiValue", "Sin ejecutar");
   }
-  setDashboardText("#dashboardStatus", "Datos cargados desde el API");
+  const modeLabel = corpus.modo_recuperacion === "dense" ? "vectorial densa" : "híbrida BM25 + vectorial (RRF)";
+  setDashboardText("#dashboardStatus", "Datos cargados · Recuperación " + modeLabel);
 }
 function renderDashboardEvaluation(evaluation) {
   setDashboardText("#retrievalKpiValue", `Hit ${evaluation.hit_at_3_pct}% · Recall ${evaluation.recall_secciones_at_3_pct}%`);
@@ -340,6 +456,8 @@ async function ejecutarBenchmarkDashboard() {
 $("#newChatBtn").addEventListener("click", startNewChat);
 $("#consultNav").addEventListener("click", startNewChat);
 $("#dashboardNav").addEventListener("click", showDashboard);
+$("#riskNav").addEventListener("click", showRisk);
+$("#riskForm").addEventListener("submit", enviarRiesgo);
 $("#refreshDashboardBtn").addEventListener("click", cargarDashboard);
 $("#runEvaluationBtn").addEventListener("click", ejecutarBenchmarkDashboard);
 $("#mobileHistoryBtn").addEventListener("click", () => document.body.classList.toggle("history-open"));

@@ -34,3 +34,7 @@ Define `ORCHESTRATION_WEBHOOK_URL` y `ORCHESTRATION_WEBHOOK_SECRET` en `.env`; s
 ## Notas de persistencia y evaluación
 
 El índice Chroma se incluye en `rag/chroma_db` y se carga sin reindexar al recibir consultas. Para reconstruirlo ejecuta `python rag/ingest.py`. La latencia del dashboard se reinicia al recrear el contenedor; el benchmark puede volver a ejecutarse desde la interfaz.
+
+La recuperación predeterminada combina búsqueda vectorial densa y BM25 con Reciprocal Rank Fusion (RRF). Se configura con RAG_RETRIEVAL_MODE=hybrid; dense permite usar solo búsqueda vectorial. BM25 carga los fragmentos existentes de rag/data/chunks.jsonl y no necesita otra dependencia ni reindexar Chroma.
+
+La interfaz incluye la vista Calcular riesgo. El formulario obtiene sus categorías válidas desde GET /api/v1/categorias y envía el cálculo a POST /api/v1/riesgo; la API key se mantiene solo en memoria de la pestaña.

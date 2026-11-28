@@ -11,6 +11,8 @@ from pathlib import Path
 import chromadb
 from sentence_transformers import SentenceTransformer
 
+from rag.bm25 import buscar as buscar_bm25
+
 AQUI = Path(__file__).resolve().parent
 DIR_CHROMA = AQUI / "chroma_db"
 COLECCION = "guias_riesgo_cv"                  # igual que en ingest.py
@@ -18,6 +20,10 @@ MODELO_EMBEDDINGS = "intfloat/multilingual-e5-small"  # igual que en ingest.py
 MODELO_LLM = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 GEMINI_TIMEOUT_SECONDS = int(os.getenv("GEMINI_TIMEOUT_SECONDS", "120"))
 TOP_K = 5
+RRF_K = 60
+MODO_RECUPERACION = os.getenv("RAG_RETRIEVAL_MODE", "hybrid").strip().lower()
+if MODO_RECUPERACION not in {"dense", "hybrid"}:
+    MODO_RECUPERACION = "hybrid"
 # Distancia coseno máxima. Valor PROVISIONAL: calibrar con preguntas de prueba.
 UMBRAL_DISTANCIA = float(os.getenv("UMBRAL_DISTANCIA", "0.22"))
 
@@ -62,15 +68,44 @@ def cargar():
 
 
 def recuperar(pregunta):
+    """Recupera con vectores densos y, por defecto, fusiona BM25 mediante RRF."""
     modelo, coleccion = cargar()
+    cantidad = min(max(TOP_K * 3, TOP_K), coleccion.count())
     vector = modelo.encode([f"query: {pregunta}"], normalize_embeddings=True)
-    r = coleccion.query(query_embeddings=vector.tolist(), n_results=TOP_K)
-    return [
-        {"id": i, "texto": t, "metadata": m, "distancia": d}
-        for i, t, m, d in zip(r["ids"][0], r["documents"][0],
-                              r["metadatas"][0], r["distances"][0])
+    r = coleccion.query(query_embeddings=vector.tolist(), n_results=cantidad)
+    densos = [
+        {"id": i, "texto": t, "metadata": m, "distancia": d, "dense_rank": pos}
+        for pos, (i, t, m, d) in enumerate(zip(
+            r["ids"][0], r["documents"][0], r["metadatas"][0], r["distances"][0]), 1)
     ]
+    if MODO_RECUPERACION == "dense":
+        return densos[:TOP_K]
 
+    lexicales = buscar_bm25(pregunta, limite=TOP_K * 3)
+    fusion = {}
+    for item in densos:
+        fusion[item["id"]] = {**item, "bm25_score": 0.0, "bm25_rank": None}
+    for pos, item in enumerate(lexicales, 1):
+        actual = fusion.get(item["id"])
+        if actual is None:
+            actual = {**item, "distancia": None, "dense_rank": None}
+            fusion[item["id"]] = actual
+        actual["bm25_score"] = item["bm25_score"]
+        actual["bm25_rank"] = pos
+
+    for item in fusion.values():
+        dense_rank = item["dense_rank"]
+        bm25_rank = item["bm25_rank"]
+        item["score_rrf"] = (
+            (1 / (RRF_K + dense_rank) if dense_rank else 0.0)
+            + (1 / (RRF_K + bm25_rank) if bm25_rank else 0.0)
+        )
+    return sorted(
+        fusion.values(),
+        key=lambda item: (-item["score_rrf"],
+                          item["distancia"] if item["distancia"] is not None else float("inf"),
+                          item["id"]),
+    )[:TOP_K]
 
 def llamar_llm(pregunta, fragmentos):
     clave = os.getenv("GEMINI_API_KEY")
@@ -161,8 +196,8 @@ def responder(pregunta):
                          "Consulta con un profesional de salud.")
 
     hallados = recuperar(pregunta)
-    traza = [{"chunk_id": f["id"], "distancia": round(f["distancia"], 3)} for f in hallados]
-    fragmentos = [f for f in hallados if f["distancia"] <= UMBRAL_DISTANCIA]
+    traza = [{"chunk_id": f["id"], "distancia": round(f["distancia"], 3) if f["distancia"] is not None else None, "score_rrf": round(f.get("score_rrf", 0.0), 6)} for f in hallados]
+    fragmentos = [f for f in hallados if (f["distancia"] is not None and f["distancia"] <= UMBRAL_DISTANCIA) or (MODO_RECUPERACION == "hybrid" and f.get("bm25_score", 0.0) > 0)]
     if not fragmentos:
         return resultado("sin_evidencia", SIN_EVIDENCIA, recuperados=traza)
 
