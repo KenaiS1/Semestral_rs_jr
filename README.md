@@ -24,6 +24,8 @@ Monorepositorio con la API FastAPI en la raíz, el motor y los recursos RAG en `
 
 La API valida `X-API-Key` en las rutas `/api/v1`. El índice RAG ya generado se incluye dentro de `rag/chroma_db`; para volver a generarlo ejecuta `python rag/ingest.py` en un entorno con las dependencias instaladas.
 
+La interfaz consulta `/api/v1/consultas` y muestra las citas y páginas que devuelve el RAG. Al iniciar una consulta pide la `API_KEY`; la clave permanece en memoria mientras la pestaña está abierta y no se guarda en el historial. Las conversaciones se almacenan localmente en el navegador. El panel Dashboard deja las métricas de evaluación como pendientes hasta importar resultados calculados.
+
 ## Ejecutar la API localmente
 
 Instala `requirements.txt`, define `API_KEY` y `GEMINI_API_KEY`, y ejecuta:
